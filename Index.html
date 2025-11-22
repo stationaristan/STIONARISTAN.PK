@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Stationaristan - Electronics, Gadgets, Jewelry & Stationery</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            color: #333;
+        }
+        header {
+            background: #1a1a1a;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 28px;
+            font-weight: bold;
+        }
+        nav {
+            background: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 16px;
+        }
+        nav a:hover {
+            text-decoration: underline;
+        }
+        .hero {
+            background: url('https://via.placeholder.com/1600x500?text=Stationaristan+Store+Banner') center/cover no-repeat;
+            height: 400px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            text-shadow: 0 0 10px rgba(0,0,0,0.6);
+        }
+        .section-title {
+            text-align: center;
+            padding: 30px 0 10px;
+            font-size: 30px;
+            font-weight: bold;
+        }
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+        }
+        .product-card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            padding: 15px;
+            text-align: center;
+        }
+        .product-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .product-card h3 {
+            margin: 10px 0;
+            font-size: 18px;
+        }
+        footer {
+            background: #1a1a1a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <header>Stationaristan</header>
+
+    <nav>
+        <a href="#electronics">Electronics</a>
+        <a href="#gadgets">Gadgets</a>
+        <a href="#jewelry">Jewelry</a>
+        <a href="#stationery">Stationery</a>
+    </nav>
+
+    <div class="hero">Welcome to Stationaristan</div>
+
+    <div id="electronics" class="section-title">Electronics</div>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Headphones" />
+            <h3>Wireless Headphones</h3>
+            <p>High-quality sound and comfort.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Power+Bank" />
+            <h3>Power Bank</h3>
+            <p>Stay charged on the go.</p>
+        </div>
+    </div>
+
+    <div id="gadgets" class="section-title">Gadgets</div>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Smart+Watch" />
+            <h3>Smart Watch</h3>
+            <p>Track your fitness and stay connected.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Mini+Speaker" />
+            <h3>Mini Speaker</h3>
+            <p>Portable and powerful.</p>
+        </div>
+    </div>
+
+    <div id="jewelry" class="section-title">Jewelry</div>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Necklace" />
+            <h3>Elegant Necklace</h3>
+            <p>Beautiful and timeless design.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Bracelet" />
+            <h3>Stylish Bracelet</h3>
+            <p>Perfect for any occasion.</p>
+        </div>
+    </div>
+
+    <div id="stationery" class="section-title">Stationery</div>
+    <div class="products">
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Notebook" />
+            <h3>Classic Notebook</h3>
+            <p>Perfect for study or work.</p>
+        </div>
+        <div class="product-card">
+            <img src="https://via.placeholder.com/300x200?text=Pen+Set" />
+            <h3>Premium Pen Set</h3>
+            <p>Write smoothly and elegantly.</p>
+        </div>
+    </div>
+
+    <footer>
+        © 2025 Stationaristan • All Rights Reserved
+    </footer>
+</body>
+</html>
